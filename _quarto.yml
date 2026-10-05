@@ -9,7 +9,7 @@ project:
 
 show-solutions: true
 show-solutions-s2: true
-show-solutions-s3: false
+show-solutions-s3: true
 
 website:
   title: "Python & PsychoPy Workshop - Aarhus University, Fall 2026"

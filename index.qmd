@@ -51,4 +51,14 @@ Each session follows the same rhythm: a short lecture introduces the concepts an
 * Your own laptop with **PsychoPy installed**. Install instructions are sent out before Session 2, and each session starts with a setup check. If the install fights back, come 15 minutes early.
 * Curiosity. A willingness to try things, break things, and read the occasional error message will carry you further than any prior experience would.
 
+## About the Workshop Instructors
+
+We are Chris Cox and Anna Zamm, and are faculty in Cognitive Science at Aarhus University. We teach courses on how to design, implement and analyze data from Cognitive Science experiments. 
+ 
+Going from idea to code to evidence is what this website teaches, and we have used it to scaffold Python and PsychoPy workshops for Cognitive Science students. 
+
+We take full responsibility for any errors and welcome corrections (AI tools were used for light editing of text and code examples). If you spot a mistake or something that could be clearer, let us know:
+
+[Christopher Cox](https://4ccoxau.github.io/) & [Anna Zamm](https://annapzamm.github.io/)
+
 Ready? Start with [Session 1](session1-python/index.qmd).

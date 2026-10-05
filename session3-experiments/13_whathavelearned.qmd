@@ -24,6 +24,6 @@ Remember to keep practicing the code, as your knowledge of it will fade without 
 
 ## One more thing
 
-You also learned to read other people's code, which is the quiet superpower. The original fleeing rabbit script will now read to you as familiar parts in a familiar order. That is what it feels like to know how to program.
+You also learned to read other people's code. The original fleeing rabbit script will now read to you as familiar parts in a familiar order. That is what it feels like to know how to program.
 
 Next: [final thoughts](14_final_thoughts.qmd).

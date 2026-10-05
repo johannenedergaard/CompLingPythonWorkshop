@@ -35,24 +35,4 @@ Your script should follow these steps:
 13. Display a thank-you message and close the experiment.
 
 
-:::: {.content-visible when-meta="show-solutions-s3"}
-
-::: {.callout-tip collapse="true" title="Show the code"}
-```python
-
-```
-
-**Keep this script safe.** It is the basis for your second portfolio assignment. 
-
-:::
-
-::::
-
-:::: {.content-visible unless-meta="show-solutions-s3"}
-
-::: {.callout-tip icon="false" title="🔒 Example code will be available here after the workshop"}
-:::
-
-::::
-
-**You have built and run two experiments and measured reaction times along the way. Great work—Session 3 is complete!**
+**You have built and run two experiments and measured reaction times along the way. Great work. Session 3 is complete!**
