@@ -1,5 +1,5 @@
 ---
-title: "Programming experiments: Python x PsychoPy"
+title: "Computational Linguistics: Python Workshop"
 subtitle: "Methods 01 × Cognition & Communication"
 ---
 
